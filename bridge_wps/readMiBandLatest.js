@@ -80,8 +80,9 @@ function datatimeToTimestamp(datetimeStr) {
 }
 const yesterdayEndTimestamp = datatimeToTimestamp(yesterdayStr + " 23:59:59");
 
-let calorie = snapshotData?.latest?.calories?.calories ?? 0; if (latestHour < 1) { calorie = 0 }
-const weight = snapshotData?.latest?.weight?.weight ?? avg_weight;
+// let calorie = snapshotData?.latest?.calories?.calories ?? 0; if (latestHour < 1) { calorie = 0 }
+const calorie = snapshotData?.latest?.calories?.calories ?? 0;
+const weight  = snapshotData?.latest?.weight?.weight ?? avg_weight;
 const dateStr = snapshotData?.daily_summary?.date ?? "1987-01-18";
 
 const maxHR = snapshotData?.daily_summary?.heart_rate?.max_hr ?? 0;
